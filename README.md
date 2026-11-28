@@ -25,10 +25,12 @@ No dependencies beyond Python 3.
 
 ## Writeup
 
-See [`writeup.tex`](writeup.tex) for a short LaTeX note. Compile with:
+- PDF: [`writeup.pdf`](writeup.pdf)
+- Source: [`writeup.tex`](writeup.tex)
 
 ```bash
-pdflatex writeup.tex
+tectonic writeup.tex
+# or: pdflatex writeup.tex
 ```
 
 ## Sources
